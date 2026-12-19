@@ -1,1 +1,0 @@
-import{r as e}from"./rolldown-runtime-BLXQ4ufn.js";import{An as t,En as n,On as r,kn as i}from"./index-D39TxARI.js";var a=t(),o=e(i(),1).forwardRef(function(e,t){let{align:i,fit:o=`cover`,...s}=e;return a.jsx(n.img,{ref:t,objectFit:o,objectPosition:i,className:r(`chakra-image`,e.className),...s})});o.displayName=`Image`;export{o as t};
