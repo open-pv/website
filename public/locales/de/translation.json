@@ -174,6 +174,13 @@
       "p": "Sie können einer Energiegenossenschaft in Iher Nähe beitreten, um sich an großen PV-Anlagen und Windrädern genossenschaftlich zu beteiligen. Eine Genossenschaft in Ihrer Nähe finden Sie auf der Website des 'Bündnis Bürgerenergie':"
     }
   },
+  "energiegenossenschaft": {
+    "heading": "Keine eigene Solaranlage möglich? Energiegenossenschaft in der Nähe:",
+    "help": {
+      "title": "Was ist eine Energiegenossenschaft?",
+      "text": "Eine Energiegenossenschaft ist ein Zusammenschluss von Bürger*innen, die gemeinsam in erneuerbare Energien investieren. Du kannst entweder Mitglied werden und in PV-Anlagen investieren, oder gemeinsam mit anderen größere PV-Anlagen auf deinem Dach umsetzen. Für die Empfehlung der nächstgelegenen Energiegenossenschaften nutzen wir die Karte des <bbe>Bündnisses Bürgerenergie (BBE)</bbe>."
+    }
+  },
   "slope": "Neigung",
   "azimuth": "Azimuth",
   "yieldPerYear": "Ertrag pro Jahr",

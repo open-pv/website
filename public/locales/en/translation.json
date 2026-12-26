@@ -175,6 +175,13 @@
       "p": "You can join an energy cooperative in your area to participate cooperatively in large PV systems and wind turbines. You can find a cooperative in your area on the website of 'Bündnis Bürgerenergie' (Citizens' Energy Alliance):"
     }
   },
+  "energiegenossenschaft": {
+    "heading": "No solar system of your own? Energy cooperative nearby",
+    "help": {
+      "title": "What is an energy cooperative?",
+      "text": "An energy cooperative is an association of citizens who jointly invest in renewable energy. You can either become a member and invest in PV systems, or realize larger PV systems on your roof together with others. To recommend the nearest energy cooperatives, we use the map of <bbe>Bündnis Bürgerenergie (BBE)</bbe>."
+    }
+  },
   "slope": "Slope",
   "azimuth": "Azimuth",
   "yieldPerYear": "Yield per year",

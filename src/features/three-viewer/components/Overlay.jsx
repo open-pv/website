@@ -1,4 +1,5 @@
 import { Button } from '@/components/ui/button'
+import { EnergiegenossenschaftInfo } from '@/features/three-viewer/components/EnergiegenossenschaftInfo'
 import { MouseHoverInfo } from '@/features/three-viewer/components/MouseHoverInfo'
 import { OverlayWrapper } from '@/features/three-viewer/components/OverlayWrapper'
 import { SceneContext } from '@/features/three-viewer/context/SceneContext'
@@ -14,7 +15,7 @@ import { Box, Menu } from '@chakra-ui/react'
 import { useContext, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
-function Overlay({ frontendState, setFrontendState }) {
+function Overlay({ frontendState, setFrontendState, geoLocation }) {
   const sceneContext = useContext(SceneContext)
   const { t } = useTranslation()
   const handleCreatePVButtonClick = () => {
@@ -40,21 +41,32 @@ function Overlay({ frontendState, setFrontendState }) {
         right='16px'
         display='flex'
         flexDirection='column'
+        alignItems='flex-end'
+        gap='8px'
         zIndex={9999}
         pointerEvents='none'
-        backgroundColor='rgba(245, 245, 245, 0.92)'
-        borderRadius='8px'
-        boxShadow='0 2px 8px rgba(0, 0, 0, 0.2)'
-        padding='8px 12px'
-        width={window.isTouchDevice ? 'fit-content' : '220px'}
       >
         {!window.isTouchDevice && (
-          <>
-            <MouseHoverInfo />
-            <Box borderTop='1px solid rgba(0,0,0,0.12)' my='4px' />
-          </>
+          <EnergiegenossenschaftInfo geoLocation={geoLocation} />
         )}
-        <ColorLegend />
+        <Box
+          display='flex'
+          flexDirection='column'
+          pointerEvents='none'
+          backgroundColor='rgba(245, 245, 245, 0.92)'
+          borderRadius='8px'
+          boxShadow='0 2px 8px rgba(0, 0, 0, 0.2)'
+          padding='8px 12px'
+          width={window.isTouchDevice ? 'fit-content' : '220px'}
+        >
+          {!window.isTouchDevice && (
+            <>
+              <MouseHoverInfo />
+              <Box borderTop='1px solid rgba(0,0,0,0.12)' my='4px' />
+            </>
+          )}
+          <ColorLegend />
+        </Box>
       </Box>
       <OverlayWrapper>
         {frontendState === 'Results' && (

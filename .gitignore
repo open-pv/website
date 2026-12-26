@@ -48,3 +48,6 @@ build/
 # Nohup
 nohup.out
 .aider*
+
+# Generated BBE snapshot (see scripts/extract-energiegenossenschaften.mjs)
+public/data/energiegenossenschaften.json
